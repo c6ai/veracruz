@@ -22,7 +22,7 @@ anyhow = "1"
 err-derive = { version = "0.2", default-features = false }
 hex = { version = "0.4.2" }
 lalrpop-util = { version = "0.19.12", features = ["lexer"] }
-lexical-core = { version = "0.8.2", default-features = false }
+lexical-core = { version = "1.0.6", default-features = false }
 mbedtls = { path = "../third-party/rust-mbedtls/mbedtls", default-features = false, features = ["std", "aesni", "padlock", "tls13"] }
 regex = "1"
 serde = { version = "1.0.185", features = ["derive"] }

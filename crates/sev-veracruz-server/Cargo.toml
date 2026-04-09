@@ -15,7 +15,7 @@ log = "0.4.13"
 policy-utils = { path = "../policy-utils", features = ["std"] }
 proxy-attestation-client = { git = "https://github.com/veracruz-project/proxy-attestation-client", tag = "v0.4" }
 raw-fd = { git = "https://github.com/veracruz-project/nitro-enclave", tag = "v0.3" }
-rustix = "=0.37.13"
+rustix = "=1.1.4"
 structopt = { version = "0.3", features = ["wrap_help"] }
 veracruz-server = { path = "../veracruz-server", features = ["sev"] }
 veracruz-utils = { path = "../veracruz-utils"}
